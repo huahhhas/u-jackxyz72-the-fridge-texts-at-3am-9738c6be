@@ -1,15 +1,17 @@
 """The Fridge Texts at 3AM: one dry, needy text from the fridge.
 
-The joke lands in three beats: the timestamp, the hot sauce that
-outlasted the relationship, and the rent ultimatum.
+Three beats: five hopeful door-openings, food that refuses to
+spawn, and the ex's hot sauce still living rent-free. The fridge
+and its owner both need closure.
 """
 
 import os
 
-# 121 characters, inside the 1-160 gate; lowercase for text-message voice.
+# 148 characters, inside the 1-160 gate; lowercase for text-message voice.
 LINE = (
-    "3:07am. your ex's hot sauce has lived in me longer than the "
-    "relationship did. use it, toss it, or start charging it rent."
+    "3:07am. you've opened me five times tonight hoping new food spawned. "
+    "it didn't. your ex's hot sauce still lives here rent-free. "
+    "we all need closure."
 )
 
 
