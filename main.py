@@ -1,24 +1,16 @@
-"""The Fridge Texts at 3AM: one dry, needy text from the fridge.
-
-Three beats: five hopeful door-openings, food that refuses to
-spawn, and the ex's hot sauce still living rent-free. The fridge
-and its owner both need closure.
-"""
+"""The Fridge Texts at 3AM: write the one line the fridge texts its owner."""
 
 import os
 
-# 148 characters, inside the 1-160 gate; lowercase for text-message voice.
 LINE = (
-    "3:07am. you've opened me five times tonight hoping new food spawned. "
-    "it didn't. your ex's hot sauce still lives here rent-free. "
-    "we all need closure."
+    "3:04am. the half onion you swore you'd use has outlived two of your "
+    "relationships. it's not food anymore, it's a tenant, and it's behind on rent."
 )
 
 
 def main() -> None:
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
 
 
