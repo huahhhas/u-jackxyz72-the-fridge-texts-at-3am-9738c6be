@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/huahhhas/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 [![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/huahhhas/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
-One 3am text from a fridge that has been quietly housing an ex's hot sauce for far too long, and has finally decided to speak up about the rent.
+One 3am text from a fridge opened five times in one night by someone hoping new food spawned, while an ex's hot sauce still lives inside rent-free. Everyone involved needs closure.
 
 ## Run it
 
