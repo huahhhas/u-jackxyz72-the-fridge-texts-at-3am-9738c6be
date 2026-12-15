@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/huahhhas/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 [![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/huahhhas/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
-One 3am text from a fridge opened five times in one night by someone hoping new food spawned, while an ex's hot sauce still lives inside rent-free. Everyone involved needs closure.
+One short line: the text message a fridge sends its owner at 3am, about the half onion that has quietly become a tenant. A dry, slightly needy appliance that has been watching the kitchen all night and is finally presenting the bill.
 
 ## Run it
 
@@ -12,7 +12,7 @@ One 3am text from a fridge opened five times in one night by someone hoping new 
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (override the directory with `OUTPUT_DIR` for local testing).
+Writes the line to `/output/entry.txt`.
 
 ---
 
