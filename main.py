@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "3:04am. the half onion you swore you'd use has outlived two of your "
-    "relationships. it's not food anymore, it's a tenant, and it's behind on rent."
+    "3am. opening me four times won't spawn new food \u2014 "
+    "i'm a fridge, not a loot box, and the leftovers aren't respawning either."
 )
 
 
